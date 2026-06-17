@@ -1,0 +1,19 @@
+# Ambiente virtual
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Dados brutos (se forem grandes, podem ser ignorados)
+data/*.csv
+
+# Notebooks de checkpoint
+.ipynb_checkpoints/
+
+# Modelos treinados (opcional – podem ser versionados se forem pequenos)
+# models/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
